@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+env/
+.venv/
+
+# Byte-compiled / cache
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+build/
+dist/
+
+# Django
+*.sqlite3
+media/
+media/*
+/chem_portal/staticfiles/
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# dotenv / environment
+.env
